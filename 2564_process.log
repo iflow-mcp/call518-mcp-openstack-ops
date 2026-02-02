@@ -1,0 +1,3 @@
+[2026-02-02] [开始] 获取项目: https://github.com/call518/MCP-OpenStack-Ops fork成功 -> /app/auto-mcp-upload/data/2564
+[2026-02-02] [完成] 阅读代码: MCP服务端,语言=python,支持stdio和streamable-http协议
+[2026-02-02] [警告] 本地测试: 由于项目依赖OpenStack外部环境，本地测试无法完全通过。构建成功，但需要OpenStack环境才能正常运行。
